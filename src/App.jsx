@@ -13,15 +13,15 @@ function App() {
 
   return (
     <BrowserRouter>
-        {window.location.pathname!='/home'|| window.location.pathname!='/' &&<NavBar></NavBar>}
-        <Routes>
-          <Route path='/' element={<Home></Home>}></Route>
-          <Route path='/home' element={<Home></Home>}></Route>
-          <Route path='/about' element={<About/>}></Route>
-          <Route path='/contact' element={<Contact></Contact>}></Route>
-          <Route path='/*' element={<div>Error 404: PageNot Found Try /about or /home or /</div>}></Route>
-        </Routes>
-      </BrowserRouter>
+      {window.location.pathname != '/home' || window.location.pathname != '/' && <NavBar></NavBar>}
+      <Routes>
+        <Route path='/' element={<Home></Home>}></Route>
+        <Route path='/home' element={<Home></Home>}></Route>
+        <Route path='/about' element={<About />}></Route>
+        <Route path='/contact' element={<Contact></Contact>}></Route>
+        <Route path='/*' element={<div>Error 404: PageNot Found Try /about or /home or /</div>}></Route>
+      </Routes>
+    </BrowserRouter>
   )
 }
 
