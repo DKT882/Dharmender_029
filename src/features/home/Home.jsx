@@ -1,5 +1,6 @@
 import React from 'react'
 import Data from '../../data/Data.js'
+import ButtonComp from '../../shared/ButtonComp.jsx'
 import { NavLink } from 'react-router-dom'
 
 const Home = () => {
@@ -10,7 +11,7 @@ const Home = () => {
                 <h1 className='text-9xl text-black'>Welcome</h1>
                 <p className='text-xl'>Hi, I am {Data["name"]}</p>
                 <p className='text-xl'>{Data["shortBio"]}</p>
-                <NavLink to='/about'> <button className='bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded'>Read more about me....</button></NavLink>
+                <NavLink to='/about'> <ButtonComp title='Know more...'/></NavLink>
             </div>
         </div>
     )
