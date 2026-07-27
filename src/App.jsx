@@ -13,7 +13,8 @@ function App() {
 
   return (
     <BrowserRouter>
-      {window.location.pathname != '/home' || window.location.pathname != '/' && <NavBar></NavBar>}
+      {/* {window.location.pathname != '/home' || window.location.pathname != '/' && <NavBar></NavBar>} */}
+      <NavBar></NavBar>
       <Routes>
         <Route path='/' element={<Home></Home>}></Route>
         <Route path='/home' element={<Home></Home>}></Route>

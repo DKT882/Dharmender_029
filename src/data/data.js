@@ -1,7 +1,7 @@
 const DUMMY_COURSES = {
     img:'https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80',
     name: 'Dharmender Kumar',
-    tag: 'Web Developer',
+    tag: 'Full-Satck Developer',
     shortBio: 'Creative front-end developer building responsive websites and web apps with modern JavaScript frameworks.',
     fullBio: 'I am a passionate web developer specializing in React, Vite, and modern CSS. I enjoy turning design ideas into polished, responsive user experiences. With a strong focus on performance and usability, I build websites that look great on desktop and mobile devices.',
     skills: [
