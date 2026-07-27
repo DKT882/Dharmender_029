@@ -3,8 +3,8 @@ import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import NavBar from './shared/NavBar'
 import Home from './features/home/Home'
-import About from './features/about/about'
-import Contact from './features/contact/contact'
+import About from './features/about/About'
+import Contact from './features/contact/Contact'
 
 
 
