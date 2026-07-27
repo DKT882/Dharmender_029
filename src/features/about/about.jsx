@@ -19,8 +19,8 @@ const About = () => {
       {/* skills cards section  */}
       <div className='flex justify-center items-center'>
         <div className='flex gap-10'>
-          {Data.skills.map((skillGroup, index) => (
-            <SkillCard key={index} title={skillGroup.title} items={skillGroup.items} />
+          {Data.skills.map((skillGroup) => (
+            <SkillCard  title={skillGroup.title} items={skillGroup.items} />
           ))}
         </div>
       </div>
@@ -32,9 +32,8 @@ const About = () => {
           <p className='text-slate-600 mt-2'>A few highlights from my work and portfolio.</p>
         </div>
         <div className='flex gap-10 justify-center items-center'>
-          {Data.projects.map((project, index) => (
+          {Data.projects.map((project) => (
             <ProjectCard
-              key={index}
               title={project.title}
               bio={project.bio}
               tags={project.tags}

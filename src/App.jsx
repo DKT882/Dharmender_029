@@ -17,8 +17,8 @@ function App() {
       <Routes>
         <Route path='/' element={<Home></Home>}></Route>
         <Route path='/home' element={<Home></Home>}></Route>
-        <Route path='/about' element={ <> <NavBar></NavBar> <About /></>}></Route>
-        <Route path='/contact' element={<> <NavBar></NavBar> <Contact /></>}></Route>
+        <Route path='/about' element={ <> <NavBar/> <About /> </>}></Route>
+        <Route path='/contact' element={<> <NavBar/> <Contact /> </>}></Route>
         <Route path='/*' element={<div>Error 404: PageNot Found Try /about or /home or /</div>}></Route>
       </Routes>
     </BrowserRouter>
